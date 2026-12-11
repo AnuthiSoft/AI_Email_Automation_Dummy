@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+</head>
+
+<body style="font-family: Arial, sans-serif;
+             font-size: 15px;
+             color: #222;
+             line-height: 1.7;
+             padding: 30px;">
+
+    <p><strong>USER ACCOUNT</strong></p>
+
+    <p>
+        Hello {{ customer_name }},
+        Your User ID for Mobil PowerWriter = {{ user_id }}
+    </p>
+
+    <!-- Actual LLM-generated response -->
+    <p>
+        {{ generated_reply }}
+    </p>
+
+    <br>
+
+    <p><strong>SET YOUR PASSWORD</strong></p>
+
+    <p>
+        Use the button below to access the
+        demo password reset page.
+    </p>
+
+    <br>
+
+    <a href="{{ reset_link }}"
+       style="background-color: #153b87;
+              color: white;
+              padding: 15px 22px;
+              text-decoration: none;
+              font-weight: bold;
+              border-radius: 3px;">
+
+        Set Your Password
+
+    </a>
+
+    <br><br><br>
+
+    <p>
+        If the button is blocked by your email or
+        security software, copy this address
+        into your browser:
+    </p>
+
+    <p>
+        <a href="{{ reset_link }}">
+            {{ reset_link }}
+        </a>
+    </p>
+
+    <br>
+
+    <p>
+        Note: To protect data integrity, IDs should
+        be assigned to, and used by, one person only.
+        Sharing user IDs is prohibited.
+    </p>
+
+</body>
+</html>

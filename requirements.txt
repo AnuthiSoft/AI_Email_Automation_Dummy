@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pyodbc
+google-genai
+python-dotenv
+jinja2
+python-multipart
+pwdlib[argon2]
+itsdangerous
